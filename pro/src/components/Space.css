@@ -1,0 +1,168 @@
+.con{
+  position: relative;
+  top: 0;
+  z-index: 1;
+  margin-left: 200px;
+  padding-left: 35px;
+  padding-top: 20px;
+}
+
+body{
+  background-color: black;
+ 
+}
+.hea{
+    display: none;
+  }
+
+.ff{
+  font-size: 10px;
+}
+.cir {
+  width: 70px !important;
+  height: 70px !important;
+  border-radius: 50% !important;
+  border: 3px solid rgb(161, 33, 48) !important;
+  object-fit: cover !important;
+  padding: 3px;
+}
+.icoo{
+padding: 0px;
+background-color: black;
+border: black;
+}
+
+.fuo{
+  background-color: black;
+}
+
+/* body {
+  overflow-x: hidden;
+} */
+
+
+@media (max-width: 576px) {
+  .cir {
+    width: 60px !important;
+    height: 60px !important;
+      padding: 2px;
+  }
+  .con{
+    position:relative;
+    top:30px;
+    right: 0;
+    z-index: 1 !important;
+    margin: 0px;
+    margin-left: 0px;
+    padding: 20px;
+    padding-left:5px;
+    text-align: center;
+  }
+  .hea{
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    left: 15px;
+    width: 100%;
+    padding: 5px;
+    margin-left: 0px;
+    display: block;
+    z-index: 1000;
+    background-color: black;
+    color: white;
+    padding-bottom: 10px;
+  }
+
+  .ff {
+    font-size: x-small;
+  }
+}
+
+
+/* second */
+
+.second{
+  position:relative;
+  top:5px;
+  margin-left: 290px;
+  margin-right:110px;
+  z-index: 1;
+}
+.c {
+  width: 30px !important;
+  height: 30px !important;
+  border-radius: 50% !important;
+  border: 2px solid rgb(161, 33, 48) !important;
+  padding: 1px;
+  object-fit: cover !important;
+  margin-left: 0px;
+  margin-top: 3px;
+}
+.cc {
+  width: 35px !important;
+  height: 35px !important;
+  border-radius: 50% !important;
+  /* border: 1px solid black !important; */
+  object-fit: cover !important;
+  margin-right: 2px;
+  
+}
+.card-header{
+  padding: 10px;
+}
+.space {
+  background-color: black;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+ 
+  background-color: black;
+  overflow-y: auto;
+}
+.chat{
+  margin-top: 30px;
+  margin-right: 40px;
+  font-size: 12px;
+}
+.seee{
+    margin-left: 70px;
+  
+}
+.flow{
+  color: lightgray;
+}
+.fl{
+   color: rgb(136, 132, 132);
+   font-size: 12px;
+}
+.ses{
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+@media(max-width:576px){
+  .second{
+  z-index: 1 !important;
+    margin-left: 40px;
+    margin-right: 40px;
+    padding-bottom: 30px;
+  }
+ .space{
+  background-color: black;
+    position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 10px;
+  background-color: black;
+  overflow-y: auto ;
+ }
+ .chat{
+  display: none;
+  margin-top: 60px;
+  font-size: 10px;
+}
+
+}

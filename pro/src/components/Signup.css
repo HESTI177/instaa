@@ -1,0 +1,94 @@
+.signfoom{
+    position: absolute;
+    top: 0;
+    border: 1px solid rgb(75, 75, 75);
+    text-align: center;
+    padding: 7px;
+    margin-top: 10px;
+    margin-left: 400px;
+    margin-right: 400px;
+    padding-bottom: 20px;
+}
+.signhe{
+    color: white;
+    font-size:x-large;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+    font-weight: bolder;
+    margin-top: 25px;
+}
+.pp{
+    color: rgb(167, 163, 163);
+    font-size: 13px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.pp2{
+    color: rgb(167, 163, 163);
+    font-size: 10px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+p{
+ color:rgb(167, 163, 163) ;   
+}
+input{
+   margin-bottom: 5px;
+   width: 210px;
+}
+input::placeholder{
+    font-size: 10px;
+}
+button{
+    width: 20px;
+}
+#bbu{
+    font-size: 10px;
+    background-color: rgb(67, 67, 198);
+    width: 210px;
+    height: 25px;
+    padding: 2px;
+    border-radius: 5px;
+}
+#bbuu{
+    font-size: 10px;
+    background-color: rgb(62, 62, 153);
+    width: 210px;
+    height: 25px;
+    padding: 2px;
+    border-radius: 5px;
+}
+.en{
+    margin-left:350px;
+}
+
+@media(max-width:576px){
+    .signfoom{
+    position: absolute;
+    top: 0;
+    border: 1px solid rgb(75, 75, 75);
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    margin-left: 100px;
+    margin-right:100px;
+    padding-bottom: 20px;
+}
+.footer{
+    margin-left: 60px;
+    margin-top: 30px;
+    font-size: 12px;
+    padding-bottom: 40px;
+}
+.mme{
+    margin-left: 40px;
+   
+}
+.mmee{
+    margin-left: 50px;
+}
+.en{
+    margin-left:99px;
+}
+}

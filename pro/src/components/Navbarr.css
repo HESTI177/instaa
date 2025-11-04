@@ -1,0 +1,75 @@
+.su{
+    position: fixed;
+    top: 0;
+    background-color: black;
+    border-right:1px solid rgb(247, 239, 239,0.2);
+    z-index: 1000;
+}
+.fancy{
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin-left: 20px;
+}
+.su a{
+  color: inherit;
+}
+.su2{
+  font-size: 17px;
+}
+.su3{
+    border-radius: 10px;
+    padding: 5px;
+    padding-left: 3px;
+    padding-right: 3px;
+}
+.su3:hover{
+   background-color: rgb(64, 64, 64);
+    cursor: pointer;
+}
+
+ 
+@media (max-width: 575.98px) { 
+  .su {
+    position: fixed;
+   bottom: 3px;
+    height: auto;
+    background-color: transparent;
+    border: none;
+    padding-top: 0px;
+    z-index: 1000;
+  }
+  h6{
+    display: none;
+  }
+  .su2{
+  font-size: 25px;
+}
+.fancy{
+  display: none;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin-left: 20px;
+  
+}
+ 
+
+  .su2 {
+    position: fixed;
+    bottom: 0;      
+    left: 0;
+    right: 0;
+    border-top: 2px solid rgb(247, 239, 239,0.6);
+    z-index: 999 !important;
+    display: flex !important;   
+    justify-content: space-around; 
+    background-color: black;
+    padding: 0.5rem 0;
+    gap: 0; 
+  }
+ .extra{
+  display: none;
+ }
+
+}
